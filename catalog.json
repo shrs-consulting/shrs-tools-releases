@@ -10,10 +10,10 @@
     },
     "effekte": {
       "version": "0.24.1",
-      "build": 7,
-      "sha256": "22d34f52b4a8252a4f38b4a815dbbe5d048bc2a9d89c5c45beb2392d39aa5b4e",
-      "downloadBytes": 80031155,
-      "installedBytes": 200984470
+      "build": 8,
+      "sha256": "c4587b9ce14285f3838c49ea6f3ea97f92a4de9e3d49eab35daee4bf16e51313",
+      "downloadBytes": 156587057,
+      "installedBytes": 395032472
     },
     "foto": {
       "version": "0.23.1",
@@ -37,5 +37,5 @@
       "installedBytes": 370695179
     }
   },
-  "updatedAt": "2026-12-02T12:18:46Z"
+  "updatedAt": "2026-12-02T15:07:24Z"
 }
