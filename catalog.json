@@ -2,11 +2,11 @@
   "schema": 1,
   "tools": {
     "light": {
-      "version": "0.21.1",
-      "build": 8,
-      "sha256": "9571a2933dce51a817a11afaae5a517032dd784b3f2f8a8f0278d763d834dce1",
-      "downloadBytes": 123941836,
-      "installedBytes": 266167430
+      "version": "0.22.0",
+      "build": 9,
+      "sha256": "30f4eded2f7371822cef2d993e9af621247ef60766e4c7c00ab6d338fe32b25b",
+      "downloadBytes": 134061247,
+      "installedBytes": 294626153
     },
     "effekte": {
       "version": "0.24.1",
@@ -37,5 +37,5 @@
       "installedBytes": 370695179
     }
   },
-  "updatedAt": "2026-12-02T11:18:51Z"
+  "updatedAt": "2026-12-02T12:09:30Z"
 }
