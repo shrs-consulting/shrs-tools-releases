@@ -24,10 +24,10 @@
     },
     "video": {
       "version": "0.20.1",
-      "build": 25,
-      "sha256": "6aec430cc6f03629a5046da5995623c329c7e61a8167f0d0b8c2fb2d9f0f3782",
-      "downloadBytes": 223174379,
-      "installedBytes": 427035744
+      "build": 26,
+      "sha256": "9fe5012ac8b4e6f678e485968eb0d74477b0748982b767c26b7459bdfebe1373",
+      "downloadBytes": 223170261,
+      "installedBytes": 427069312
     },
     "vektor": {
       "version": "0.24.1",
@@ -37,5 +37,5 @@
       "installedBytes": 370695179
     }
   },
-  "updatedAt": "2026-12-02T10:31:58Z"
+  "updatedAt": "2026-12-02T11:18:51Z"
 }
